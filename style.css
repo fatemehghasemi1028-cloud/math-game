@@ -1,0 +1,39 @@
+/* فراخوانی فونت زیبای وزیرمتن برای فارسی */
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css');
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    text-align: center; /* وسط‌چین کردن کل محتوای صفحه */
+    margin: 0;
+    padding: 30px 15px;
+    background-color: #f4f4f9; /* یک پس‌زمینه خنثی و ملایم فعلی */
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* استایل استاندارد و بزرگ برای دکمه‌ها */
+button {
+    font-family: 'Vazirmatn', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 30px; /* بزرگ‌تر کردن ابعاد دکمه */
+    margin: 10px;      /* فاصله انداختن بین دکمه‌ها */
+    border: none;
+    border-radius: 12px; /* گرد کردن گوشه‌های دکمه */
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* سایه ملایم برای عمق دادن */
+    transition: transform 0.2s; /* انیمیشن نرم هنگام لمس */
+}
+
+/* افکت کوچک هنگام رفتن روی دکمه */
+button:hover {
+    transform: scale(1.05);
+}
