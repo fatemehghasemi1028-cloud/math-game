@@ -7,8 +7,8 @@ body {
     margin: 0;
     padding: 50px 20px;
     min-height: 100vh;
-    /* پس‌زمینه گرادیانت تاریک و کهکشانی بر اساس طیف‌های انتخابی شما */
-    background: radial-gradient(circle at center, #1b0238 0%, #0d05ab 40%, #46038a 70%, #6b0101 100%);
+    /* ترکیب متوازن: ۴۵٪ آبی سلطنتی، ۴۵٪ زرشکی و ۱۰٪ بنفش در پس‌زمینه */
+    background: radial-gradient(circle at center, #46038a 0%, #0d05ab 45%, #6b0101 90%, #150000 100%);
     color: #ffd700;
 }
 
@@ -20,7 +20,7 @@ h1 {
     color: #ffeb88;
     margin-bottom: 15px;
     padding: 18px 45px;
-    background: linear-gradient(135deg, rgba(30, 2, 60, 0.9) 0%, rgba(70, 3, 138, 0.95) 100%);
+    background: linear-gradient(135deg, rgba(13, 5, 171, 0.85) 0%, rgba(107, 1, 1, 0.85) 100%);
     border: 2px solid #ffb703;
     border-radius: 18px;
     box-shadow: 0 0 25px rgba(255, 183, 3, 0.4), inset 0 0 15px rgba(255, 215, 0, 0.3);
@@ -43,8 +43,8 @@ button {
     color: #ffe6a7;
     padding: 16px 36px;
     margin: 12px;
-    /* پس‌زمینه تیره و سلطنتی */
-    background: linear-gradient(135deg, #32025c 0%, #150228 60%, #4a0101 100%);
+    /* پس‌زمینه ترکیبی ملایم آبی و زرشکی تیره */
+    background: linear-gradient(135deg, #160759 0%, #4a0215 60%, #120000 100%);
     border: 2px solid #ffb703; /* قاب طلایی */
     border-radius: 14px;
     cursor: pointer;
@@ -55,7 +55,7 @@ button {
 /* افکت حرکتی وقتی روی دکمه می‌رویم */
 button:hover {
     transform: translateY(-4px) scale(1.05);
-    background: linear-gradient(135deg, #46038a 0%, #20033b 50%, #6b0101 100%);
+    background: linear-gradient(135deg, #240b8a 0%, #6b0101 50%, #300109 100%);
     color: #ffffff;
     border-color: #ffd700;
     box-shadow: 0 10px 25px rgba(255, 183, 3, 0.6), 0 0 15px rgba(255, 215, 0, 0.5);
