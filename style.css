@@ -8,7 +8,7 @@ body {
     padding: 50px 20px;
     min-height: 100vh;
     /* ترکیب متوازن: ۴۵٪ آبی سلطنتی، ۴۵٪ زرشکی و ۱۰٪ بنفش در پس‌زمینه */
-    background: radial-gradient(circle at center, #46038a 0%, #0d05ab 45%, #6b0101 90%, #150000 100%);
+    background: radial-gradient(circle at center, #46038a 0%, #0d05ab 45%, #6b0101 85%, #150000 100%);
     color: #ffd700;
 }
 
