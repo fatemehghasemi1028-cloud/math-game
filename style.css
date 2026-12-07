@@ -8,7 +8,7 @@ body {
     padding: 50px 20px;
     min-height: 100vh;
     /* تغییر از حالت دایره‌ای به خطی و مورب  (پراکندگی متوازن رنگ‌ها) */
-    background: linear-gradient(135deg, #46038a 0%, #0d05ab 25%, #6b0101 75%);
+    background: linear-gradient(135deg, #46038a 0%, #0d05ab 20%, #6b0101 65%);
     color: #ffd700;
 }
 
