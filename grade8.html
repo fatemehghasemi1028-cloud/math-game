@@ -1,13 +1,169 @@
-<!DOCTYPE htmh>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-   <meta charset="UTF-8">
-   <title>ریاضی پایه هشتم</title>
-   <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ریاضی پایه هشتم — توان</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .panel {
+            max-width: 720px;
+            margin: 25px auto;
+            padding: 25px;
+            border-radius: 16px;
+            background: rgba(18, 4, 42, 0.78);
+            border: 1.5px solid rgba(255, 183, 3, 0.65);
+        }
+        .hidden {
+            display: none;
+        }
+        .video-controls-bar, .action-row {
+            margin-top: 18px;
+        }
+        .video-box {
+            background: rgba(0, 0, 0, 0.45);
+            border-radius: 12px;
+            padding: 15px;
+            border: 1px solid rgba(255, 215, 0, 0.35);
+        }
+        video {
+            width: 100%;
+            max-height: 360px;
+            border-radius: 10px;
+            background: #090114;
+        }
+        .secondary-btn {
+            font-size: 16px;
+            padding: 10px 22px;
+            margin: 8px;
+        }
+        .level-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 999px;
+            background: rgba(255, 183, 3, 0.18);
+            border: 1px solid #ffb703;
+            color: #ffeb88;
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+    </style>
 </head>
 <body>
-   <h1>ریاضی پایه هشتم</h1>
-   <p>به بخش آموزش و بازی‌های پایه هشتم خوش آمدید</p>
-   <a href="index.html"><button>بازگشت به صفحه اصلی</button></a>
+    <h1>توان</h1>
+    <p>ریاضی پایه هشتم — مسیر دلخواهت را انتخاب کن</p>
+
+    <div id="main-menu" class="panel">
+        <button onclick="openSection('learn-section')">آموزش</button>
+        <button onclick="openSection('practice-section')">تمرین و تکرار</button>
+        <button onclick="openSection('exam-section')">آزمون</button>
+
+        <div class="action-row">
+            <a href="index.html">
+                <button type="button" class="secondary-btn">بازگشت به انتخاب پایه‌ها</button>
+            </a>
+        </div>
+    </div>
+
+    <div id="learn-section" class="panel hidden">
+        <h2>آموزش مفهومی توان</h2>
+        <div class="video-box">
+            <video id="lesson-video" controls preload="metadata">
+                <source src="" type="video/mp4">
+                مرورگر شما از پخش ویدیو پشتیبانی نمی‌کند.
+            </video>
+            <p style="margin: 12px 0 4px; font-size: 15px;">
+                از نوار کنترل ویدیو می‌توانی هر جا خواستی توقف (Pause) کنی یا جلو و عقب ببری.
+            </p>
+        </div>
+
+        <div class="video-controls-bar">
+            <button type="button" class="secondary-btn" onclick="openSection('main-menu')">بازگشت به سه دکمه</button>
+            <button type="button" class="secondary-btn" onclick="openSection('examples-section')">رد شدن و رفتن به مثال‌ها</button>
+        </div>
+    </div>
+
+    <div id="examples-section" class="panel hidden">
+        <h2>مثال‌های حل‌شده توان</h2>
+        <p style="margin-bottom: 20px;">
+            مثال نمونه: در ضرب توان‌های هم‌اساس، توان‌ها را با هم جمع می‌کنیم؛ مثلاً $2^3 \times 2^2 = 2^{3+2} = 2^5 = 32$.
+        </p>
+        <div class="action-row">
+            <button type="button" class="secondary-btn" onclick="openSection('practice-section')">رفتن به تمرین و تکرار</button>
+            <button type="button" class="secondary-btn" onclick="openSection('main-menu')">بازگشت به سه دکمه</button>
+        </div>
+    </div>
+
+    <div id="practice-section" class="panel hidden">
+        <h2>تمرین و تکرار</h2>
+        <div id="practice-level-badge" class="level-badge">سطح فعلی: متوسط</div>
+        <p id="practice-question" style="margin-bottom: 20px;">
+            حاصل $3^4 \div 3^2$ را به صورت یک عدد توان‌دار و سپس مقدار عددی بنویس.
+        </p>
+
+        <div class="action-row">
+            <button type="button" class="secondary-btn" onclick="changePracticeLevel('آسان')">سوال راحت‌تر</button>
+            <button type="button" class="secondary-btn" onclick="changePracticeLevel('سخت')">سوال سخت‌تر</button>
+        </div>
+        <div class="action-row">
+            <button type="button" class="secondary-btn" onclick="openSection('main-menu')">بازگشت به سه دکمه</button>
+        </div>
+    </div>
+
+    <div id="exam-section" class="panel hidden">
+        <h2>آزمون توان</h2>
+        <p style="margin-bottom: 20px;">سطح آزمون را انتخاب کن:</p>
+
+        <div class="action-row">
+            <button type="button" class="secondary-btn" onclick="startExam('ساده')">آزمون ساده</button>
+            <button type="button" class="secondary-btn" onclick="startExam('متوسط')">آزمون متوسط</button>
+            <button type="button" class="secondary-btn" onclick="startExam('پیشرفته')">آزمون پیشرفته</button>
+        </div>
+        <p id="exam-status" style="margin: 16px 0 6px; font-size: 16px;"></p>
+
+        <div class="action-row">
+            <button type="button" class="secondary-btn" onclick="openSection('main-menu')">بازگشت به سه دکمه</button>
+        </div>
+    </div>
+
+    <script>
+        function openSection(sectionId) {
+            const sections = [
+                'main-menu',
+                'learn-section',
+                'examples-section',
+                'practice-section',
+                'exam-section'
+            ];
+            sections.forEach(id => {
+                document.getElementById(id).classList.toggle('hidden', id !== sectionId);
+            });
+
+            if (sectionId !== 'learn-section') {
+                const vid = document.getElementById('lesson-video');
+                if (vid && !vid.paused) {
+                    vid.pause();
+                }
+            }
+        }
+
+        function changePracticeLevel(level) {
+            const badge = document.getElementById('practice-level-badge');
+            const question = document.getElementById('practice-question');
+            badge.textContent = 'سطح فعلی: ' + level;
+
+            if (level === 'آسان') {
+                question.textContent = 'عبارت $5^2 \times 5^3$ را به صورت یک توان بنویس.';
+            } else {
+                question.textContent = 'حاصل عبارت $(2^3)^2 \div 2^4$ را محاسبه کن.';
+            }
+        }
+
+        function startExam(level) {
+            const status = document.getElementById('exam-status');
+            status.textContent = 'آزمون سطح «' + level + '» آماده بارگذاری سوال‌هاست.';
+        }
+    </script>
 </body>
-</html>
+   </html>
+   
